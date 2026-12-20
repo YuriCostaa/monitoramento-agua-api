@@ -1,4 +1,8 @@
-# Monitoramento de Consumo de Água
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Monitoramento de Consumo de Água" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
 API REST para registrar e consultar leituras de hidrômetros, com autenticação JWT e um dashboard web simples. Projeto acadêmico desenvolvido na Universidade Católica de Brasília (UCB).
 
